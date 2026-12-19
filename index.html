@@ -5,9 +5,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Estrogen Elite – Counter-Strike Team</title>
+  <meta name="description" content="Estrogen Elite – a Counter-Strike team that plays loud, plays together, and plays to win.">
+  <meta name="theme-color" content="#1D2A3A">
+  <!-- Link preview (Discord etc.). Replace YOUR-DOMAIN with your real address once the site is online. -->
+  <meta property="og:title" content="Estrogen Elite">
+  <meta property="og:description" content="A Counter-Strike team that plays loud, plays together, and plays to win.">
+  <meta property="og:image" content="https://YOUR-DOMAIN/image/wallpaper.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600&display=swap"
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;700&family=Work+Sans:wght@400;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -15,7 +24,7 @@
 <body>
 
   <header>
-    <a class="logo" href="#top">Estrogen Elite</a>
+    <a class="logo" href="#top">Estrogen <span>Elite</span></a>
     <nav aria-label="Main">
       <a href="#roster">Roster</a>
       <a href="#about">About</a>
@@ -32,69 +41,101 @@
         <a class="btn" href="#roster">Meet the roster</a>
       </div>
     </div>
-    <div class="flag" aria-hidden="true"></div>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Play loud ✦ Play together ✦ Play to win ✦ Play loud ✦ Play together ✦ Play to win ✦</span>
+        <span>Play loud ✦ Play together ✦ Play to win ✦ Play loud ✦ Play together ✦ Play to win ✦</span>
+      </div>
+    </div>
 
     <section id="roster">
       <div class="wrap">
+        <p class="kicker">01 — Roster</p>
         <h2>The roster</h2>
         <p class="lead">Five players, one team.</p>
+        <!--
+          Steam links: replace https://steamcommunity.com/ in each card with that player's full profile address,
+          e.g. https://steamcommunity.com/id/name or https://steamcommunity.com/profiles/7656119...
+        -->
         <div class="players">
           <article class="player">
-            <div class="pic"><span aria-hidden="true">1</span><img src="image/player1.png" alt="Player 1"
+            <div class="pic"><span aria-hidden="true">1</span><img src="image/player1.png" alt="Ellie"
                 onerror="this.remove()"></div>
             <div class="info">
-              <h3>Ellie</h3>
-              <p>Entry</p>
+              <div>
+                <h3><a href="https://steamcommunity.com/id/Emo_Experat/" target="_blank" rel="noopener"
+                    aria-label="Ellie on Steam (opens in a new tab)">Ellie</a></h3>
+                <span class="role">Entry</span>
+              </div>
+              <span class="num" aria-hidden="true">01</span>
             </div>
           </article>
           <article class="player">
-            <div class="pic"><span aria-hidden="true">2</span><img src="image/player2.png" alt="Player 2"
+            <div class="pic"><span aria-hidden="true">2</span><img src="image/player2.png" alt="Feeli"
                 onerror="this.remove()"></div>
             <div class="info">
-              <h3>Feeli</h3>
-              <p>AWP</p>
+              <div>
+                <h3><a href="https://steamcommunity.com/id/Feeli_theGamer" target="_blank" rel="noopener"
+                    aria-label="Feeli on Steam (opens in a new tab)">Feeli</a></h3>
+                <span class="role">AWP</span>
+              </div>
+              <span class="num" aria-hidden="true">02</span>
             </div>
           </article>
           <article class="player">
             <div class="pic"><span aria-hidden="true">3</span><img src="image/player3.png" alt="Player 3"
                 onerror="this.remove()"></div>
             <div class="info">
-              <h3>Player 3</h3>
-              <p>Role</p>
+              <div>
+                <h3><a href="https://steamcommunity.com/" target="_blank" rel="noopener"
+                    aria-label="Player 3 on Steam (opens in a new tab)">Player 3</a></h3>
+                <span class="role">Role</span>
+              </div>
+              <span class="num" aria-hidden="true">03</span>
             </div>
           </article>
           <article class="player">
             <div class="pic"><span aria-hidden="true">4</span><img src="image/player4.png" alt="Player 4"
                 onerror="this.remove()"></div>
             <div class="info">
-              <h3>Player 4</h3>
-              <p>Role</p>
+              <div>
+                <h3><a href="https://steamcommunity.com/" target="_blank" rel="noopener"
+                    aria-label="Player 4 on Steam (opens in a new tab)">Player 4</a></h3>
+                <span class="role">Role</span>
+              </div>
+              <span class="num" aria-hidden="true">04</span>
             </div>
           </article>
           <article class="player">
             <div class="pic"><span aria-hidden="true">5</span><img src="image/player5.png" alt="Player 5"
                 onerror="this.remove()"></div>
             <div class="info">
-              <h3>Player 5</h3>
-              <p>Role</p>
+              <div>
+                <h3><a href="https://steamcommunity.com/" target="_blank" rel="noopener"
+                    aria-label="Player 5 on Steam (opens in a new tab)">Player 5</a></h3>
+                <span class="role">Role</span>
+              </div>
+              <span class="num" aria-hidden="true">05</span>
             </div>
           </article>
         </div>
       </div>
     </section>
-    <div class="flag thin" aria-hidden="true"></div>
 
     <section id="about">
       <div class="wrap">
         <div>
+          <p class="kicker">02 — About</p>
           <h2>About the team</h2>
           <p>Estrogen Elite is a Counter-Strike team built on good comms, degenerate level brainrot, and just plain old
             fun.</p>
-          <p>Teams history comming soon when i have the motivation to write it down</p>
+          <p>Team history coming soon, when I have the motivation to write it down.</p>
         </div>
         <ul class="stats">
           <li><span>Game</span><span>Counter-Strike</span></li>
           <li><span>Founded</span><span>2024</span></li>
+          <!-- Check this number: the roster says five players -->
           <li><span>Players</span><span>2</span></li>
           <li><span>Record</span><span>W – L</span></li>
         </ul>
@@ -103,33 +144,47 @@
 
     <section id="matches">
       <div class="wrap">
+        <p class="kicker">03 — Matches</p>
         <h2>Matches</h2>
         <p class="lead">Upcoming and recent games.</p>
-        <div class="match">
+        <!--
+          Each match: put class "upcoming", "win" or "loss" next to "match".
+          For a finished game, write the score (e.g. 13 : 9) and change the last label to Win or Loss.
+        -->
+        <div class="match upcoming">
           <time datetime="2026-12-01">1 Dec 2026</time>
-          <div>
-            <strong>Estrogen Elite vs Opponent</strong>
-            <span class="type">5v5</span>
+          <div class="teams">
+            <strong>Estrogen Elite <span class="vs">vs</span> Opponent</strong>
+            <span class="meta">5v5 · Map</span>
           </div>
-          <span>Upcoming</span>
+          <span class="score">– : –</span>
+          <span class="result">Upcoming</span>
         </div>
         <div class="match">
           <time datetime="2026-12-01">1 Dec 2026</time>
-          <div>
-            <strong>Estrogen Elite vs Opponent</strong>
-            <span class="type">Wingman</span>
+          <div class="teams">
+            <strong>Estrogen Elite <span class="vs">vs</span> Opponent</strong>
+            <span class="meta">Wingman · Map</span>
           </div>
-          <span>Recent</span>
-      </div>
+          <span class="score">– : –</span>
+          <span class="result">Recent</span>
+        </div>
       </div>
     </section>
   </main>
 
   <div class="flag" aria-hidden="true"></div>
   <footer>
-    <p>&copy; 2026 Estrogen Elite. Find us on <a href="https://www.faceit.com/en/teams/6bc1301d-801a-49da-abb9-5d9783f76c84">Faceit</a>.</p>
+    <p>&copy; 2026 Estrogen Elite. Find us on <a
+        href="https://www.faceit.com/en/teams/6bc1301d-801a-49da-abb9-5d9783f76c84">Faceit</a>.</p>
   </footer>
 
+  <script>
+    const header = document.querySelector('header');
+    const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 40);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
 </body>
 
 </html>
